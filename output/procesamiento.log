@@ -1,0 +1,14 @@
+2025-09-07 21:41:18,253 - INFO - Iniciando procesamiento de facturas
+2025-09-07 21:41:18,253 - INFO - Procesando archivo: factura 2.jpg
+2025-09-07 21:41:49,553 - INFO - HTTP Request: POST http://localhost:11434/api/generate "HTTP/1.1 200 OK"
+2025-09-07 21:41:49,554 - INFO - Datos extraídos de factura 2.jpg: 15 campos
+2025-09-07 21:41:49,554 - INFO - Procesando archivo: factura 4.pdf
+2025-09-07 21:42:14,179 - INFO - HTTP Request: POST http://localhost:11434/api/generate "HTTP/1.1 200 OK"
+2025-09-07 21:42:14,179 - INFO - Datos extraídos de factura 4.pdf: 15 campos
+2025-09-07 21:42:14,180 - INFO - Procesando archivo: image2025-06-20-115023.pdf
+2025-09-07 21:42:29,261 - INFO - HTTP Request: POST http://localhost:11434/api/generate "HTTP/1.1 200 OK"
+2025-09-07 21:42:29,261 - INFO - Datos extraídos de image2025-06-20-115023.pdf: 15 campos
+2025-09-07 21:42:29,262 - INFO - Procesando archivo: image2025-06-20-115054.pdf
+2025-09-07 21:42:47,114 - INFO - HTTP Request: POST http://localhost:11434/api/generate "HTTP/1.1 200 OK"
+2025-09-07 21:42:47,114 - INFO - Datos extraídos de image2025-06-20-115054.pdf: 30 campos
+2025-09-07 21:42:47,147 - INFO - Excel generado con 4 facturas procesadas
